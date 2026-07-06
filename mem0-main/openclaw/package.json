@@ -1,0 +1,12 @@
+{
+  "name": "openclaw-mem0",
+  "version": "0.1.0",
+  "description": "OpenClawd plugin bridge for Clawd Memory and OpenMemory compatibility.",
+  "type": "module",
+  "main": "index.ts",
+  "scripts": {
+    "test": "node --test index.test.ts"
+  },
+  "keywords": ["openclawd", "clawd-memory", "openmemory", "mem0"],
+  "license": "MIT"
+}

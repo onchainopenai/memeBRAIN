@@ -1,0 +1,32 @@
+{
+  "id": "openclaw-mem0",
+  "name": "OpenClawd Memory",
+  "kind": "memory-provider",
+  "description": "Routes agent memory operations through Clawd Memory while preserving OpenMemory and mem0 compatibility.",
+  "entry": "./index.ts",
+  "configSchema": {
+    "type": "object",
+    "properties": {
+      "apiUrl": {
+        "type": "string",
+        "default": "http://localhost:8765",
+        "description": "OpenMemory API base URL for MCP and graph bridge routes."
+      },
+      "graphUrl": {
+        "type": "string",
+        "default": "http://localhost:8787/api/graph",
+        "description": "Standalone Clawd Memory graph endpoint fallback."
+      },
+      "userId": {
+        "type": "string",
+        "default": "clawd",
+        "description": "Default local OpenMemory user id."
+      },
+      "vault": {
+        "type": "string",
+        "default": "MemeBRain/vault",
+        "description": "Default Clawd Memory vault path."
+      }
+    }
+  }
+}
