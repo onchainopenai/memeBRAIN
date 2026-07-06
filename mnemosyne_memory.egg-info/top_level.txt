@@ -1,0 +1,8 @@
+hermes_memory_provider
+hermes_plugin
+mem0-main
+mnemosyne
+results
+skills
+tools
+vault
